@@ -1,0 +1,2 @@
+# Welcome to the Enterprise Linux Exploit Mapper wiki!
+The first cut of elem, 0.0.1 through 0.1.x, was an alpha/beta release.  This gave us the chance to characterize what we wanted the tool to accomplish and how we wanted it to behave.  The 0.2.x version, and beyond, is a redesign following better software engineering principles.  Our premise is that this will go a long way towards the stability of the elem tool.
